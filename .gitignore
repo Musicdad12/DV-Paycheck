@@ -1,0 +1,4 @@
+/src/release/
+/src/verification/*.exe
+/src/verification/*.dll
+/src/verification/*.png

@@ -1,0 +1,8 @@
+{
+  "Id": "DV Paycheck",
+  "DisplayName": "DV Paycheck",
+  "Version": "1.0.1",
+  "ManagerVersion": "0.27.0",
+  "AssemblyName": "DV Paycheck.dll",
+  "EntryMethod": "DVPaycheck.Plugin.Load"
+}
